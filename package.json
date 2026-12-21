@@ -1,0 +1,20 @@
+{
+  "name": "revenge-moeguard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/MoeGuard/index.js",
+  "scripts": {
+    "test": "npm run build && node test.cjs",
+    "build": "node build.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "commonjs",
+  "dependencies": {
+    "base64-js": "^1.5.1",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "jpeg-js": "^0.4.4"
+  }
+}

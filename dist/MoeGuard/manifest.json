@@ -1,0 +1,19 @@
+{
+  "name": "MoeGuard 喵图混淆",
+  "description": "本地混淆 PNG / JPEG、还原 MOE v3 图片。自动收发取决于 Discord 版本。",
+  "authors": [
+    {
+      "name": "ztztfdsf (MoeGuard)",
+      "id": "0"
+    },
+    {
+      "name": "Revenge port",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_image"
+  },
+  "hash": "a4c52bf5cde64545c4e5eaccbbba8da38da30ebe817976b4e4a3753ae71fb3d0"
+}
